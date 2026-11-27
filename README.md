@@ -1,3 +1,3 @@
-$NAME = "Rehan Khan" \n
-$EMAIL = "rehnakhan98112", "@gmail.com"; \n
+$NAME = "Rehan Khan"
+$EMAIL = "rehnakhan98112", "@gmail.com";
 $PASSION = "Software Developer"
